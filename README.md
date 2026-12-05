@@ -27,3 +27,6 @@ Pituitary tumor
 No tumor
 
 https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset?resource=download
+
+200 mask images can be downloaded:
+https://drive.google.com/file/d/1mwN5WX1Q9nr_rgeu9kbys-eObPIBn7t4/view?usp=sharing
